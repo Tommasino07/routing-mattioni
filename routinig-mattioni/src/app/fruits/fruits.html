@@ -1,0 +1,15 @@
+<div class="container mt-3">
+  <h2>Frutti</h2>
+  <div class="d-flex flex-wrap gap-2 justify-content-center">
+    @for (fruit of fruits; track fruit) {
+      <div style="width: 8rem;">
+        <div class="card h-100">
+          <div class="card-body text-center p-2">
+            <span style="font-size:1.5rem;">{{ fruit.emoji }}</span>
+            <h6 class="card-title mt-1 mb-0" style="font-size:1rem;">{{ fruit.name }}</h6>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
